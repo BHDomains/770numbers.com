@@ -81,12 +81,12 @@ figure.art img{display:block;width:100%;height:auto}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding:90px 0 50px}.hero{min-height:0}.srch{grid-template-columns:1fr}figure.art{max-width:240px}}
 </style></head>
 <body>
-<header><div class="wrap"><a class="logo" href="#top">770<span>numbers.com</span></a><nav><a href="#search">Numbers</a><a href="#why">Why 770</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="#top">770<span>numbers.com</span></a><nav><a href="numbers.html">Numbers</a><a href="#why">Why 770</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav></div></header>
 <section class="hero" id="top"><div class="wrap" id="numbers"><div>
 <p class="eyebrow">Premium phone numbers</p>
 <h1>Premium<br><em>770</em> Numbers</h1>
 <p class="lede">A distinguished collection of memorable phone numbers featuring 770, for individuals, businesses, and institutions in our community.</p>
-<a class="btn" href="#search">Search numbers</a>
+<a class="btn" href="numbers.html">View numbers</a>
 </div><figure class="art"><img id="art-side" alt="Painting by Simcha R.C." width="1072" height="1072"></figure></div></section>
 <section class="points" id="why"><div class="wrap grid">
 <div class="pt"><svg viewBox="0 0 48 48"><path d="M6 34 4 14l11 9 9-14 9 14 11-9-2 20Z"/><path d="M8 40h32"/></svg><h3>Meaningful &amp;<br>Distinguished</h3><p>Numbers with the special 770 connection</p></div>
@@ -96,11 +96,10 @@ figure.art img{display:block;width:100%;height:auto}
 </div></section>
 
 <section class="sec" id="search"><div class="wrap"><div class="srch"><div>
-<h2>Find your <em>number</em></h2>
-<p class="sub">Search by digits or a pattern, for example 770, 7777, or the last four digits you want. Every number is listed with its price.</p>
-<form class="search" id="sf" role="search"><input id="q" inputmode="numeric" autocomplete="off" placeholder="Type digits, e.g. 770" aria-label="Search numbers"><button type="submit">Search</button></form>
-<p class="hint">Sequential numbers are available in blocks.</p>
-<div class="results" id="res" aria-live="polite"></div>
+<h2>Browse the <em>numbers</em></h2>
+<p class="sub">See every available number with its price, grouped by type: blocks of sequential numbers, easy-to-remember numbers, and more.</p>
+<a class="btn" href="numbers.html">View all numbers</a>
+<p class="hint" style="margin-top:18px">Looking for something specific? Write to <a href="mailto:mendy@770numbers.com" style="color:var(--gold)">mendy@770numbers.com</a>.</p>
 </div><figure class="art"><img id="art-front" alt="Painting by Simcha R.C." width="1072" height="1072"></figure></div></div></section>
 <section class="sec alt" id="own"><div class="wrap">
 <h2>Yours to <em>keep</em></h2>
@@ -128,11 +127,6 @@ figure.art img{display:block;width:100%;height:auto}
 <div><small>For all inquiries, please contact</small><a href="mailto:mendy@770numbers.com">mendy@770numbers.com</a><!-- PHONE SLOT: add contact phone number here when the user supplies it --></div>
 </div></div></section>
 <footer>&copy; 770numbers.com</footer>
-<script>window.NUMBERS=[];</script>
-<script>(()=>{const L=window.NUMBERS||[],R=document.getElementById('res'),Q=document.getElementById('q'),M='mendy@770numbers.com';
-const d=s=>s.replace(/\D/g,'');
-function show(){const q=d(Q.value);const f=L.filter(x=>!q||d(x.n).includes(q));R.innerHTML='';
-if(!f.length){R.style.display='block';R.innerHTML='<p class="empty">'+(L.length?'No match for that. ':'Our list is being finalized. ')+'Tell us the digits you want at <a href="mailto:'+M+'">'+M+'</a> and we will check.</p>';return}
-R.style.display='grid';f.forEach(x=>{const e=document.createElement('div');e.className='num';e.innerHTML='<b></b><span></span><br><a></a>';e.querySelector('b').textContent=x.n;e.querySelector('span').textContent=x.price||'';const a=e.querySelector('a');a.textContent='Ask about this number';a.href='mailto:'+M+'?subject='+encodeURIComponent('Number inquiry: '+x.n);R.appendChild(e)})}
-document.getElementById('sf').addEventListener('submit',e=>{e.preventDefault();show()});Q.addEventListener('input',show);show()})();</script>
+
+
 <script>(function(){function L(src,v,id){var s=document.createElement('script');s.async=true;s.onload=function(){var e=document.getElementById(id);if(e&&window[v])e.src=window[v]};s.src=src;document.body.appendChild(s)}L('art-side.js','ART_SIDE','art-side');L('art-front.js','ART_FRONT','art-front')})();</script></body></html>
