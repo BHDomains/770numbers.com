@@ -1,12 +1,12 @@
-/* Edit prices and numbers here. "block" entries show several numbers together. */
+/* Edit prices, numbers and the state/region label (st) here. "block" entries show several numbers together. */
 window.NUMBERS=[
-{cat:"Sequential blocks",block:["680-770-1770","680-770-2770","680-770-3770","680-770-4770"],price:"$105 each",deal:"Or take all 4 for $300"},
-{cat:"Easy numbers",n:"609-666-6770",price:"$205"},
-{cat:"Easy numbers",n:"332-310-0770",price:"$95"},
-{cat:"770 numbers",n:"631-770-5770",price:"$105"},
-{cat:"770 numbers",n:"646-770-7642",price:"$95"},
-{cat:"770 numbers",n:"646-652-9770",price:"$95"},
-{cat:"770 numbers",n:"917-796-6770",price:"$95"},
-{cat:"770 numbers",n:"929-359-2770",price:"$95"},
-{cat:"770 numbers",n:"929-617-8770",price:"$95"}
+{cat:"Sequential blocks",st:"Western New York",block:["680-770-1770","680-770-2770","680-770-3770","680-770-4770"],price:"$105 each",deal:"Or take all 4 for $300"},
+{cat:"Easy numbers",st:"NJ",n:"609-666-6770",price:"$205"},
+{cat:"Easy numbers",st:"NYC",n:"332-310-0770",price:"$95"},
+{cat:"770 numbers",st:"Long Island, New York",n:"631-770-5770",price:"$105"},
+{cat:"770 numbers",st:"NYC",n:"646-770-7642",price:"$95"},
+{cat:"770 numbers",st:"NYC",n:"646-652-9770",price:"$95"},
+{cat:"770 numbers",st:"NYC",n:"917-796-6770",price:"$95"},
+{cat:"770 numbers",st:"NYC",n:"929-359-2770",price:"$95"},
+{cat:"770 numbers",st:"NYC",n:"929-617-8770",price:"$95"}
 ];
