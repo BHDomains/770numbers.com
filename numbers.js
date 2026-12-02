@@ -3,10 +3,10 @@ window.NUMBERS=[
 {cat:"Sequential blocks",st:"Syracuse, New York",block:["680-770-1770","680-770-2770","680-770-3770","680-770-4770"],price:"$105 each",deal:"Or take all 4 for $300"},
 {cat:"Easy numbers",st:"NJ",n:"609-666-6770",price:"$205"},
 {cat:"Easy numbers",st:"NYC",n:"332-310-0770",price:"$95"},
-{cat:"770 numbers",st:"Long Island, NY",n:"631-770-5770",price:"$105"},
-{cat:"770 numbers",st:"NYC",n:"646-770-7642",price:"$95"},
-{cat:"770 numbers",st:"NYC",n:"646-652-9770",price:"$95"},
-{cat:"770 numbers",st:"NYC",n:"917-796-6770",price:"$95"},
-{cat:"770 numbers",st:"NYC",n:"929-359-2770",price:"$95"},
-{cat:"770 numbers",st:"NYC",n:"929-617-8770",price:"$95"}
+{cat:"Easy numbers",st:"Long Island, NY",n:"631-770-5770",price:"$105"},
+{cat:"Easy numbers",st:"NYC",n:"646-770-7642",price:"$95"},
+{cat:"Easy numbers",st:"NYC",n:"646-652-9770",price:"$95"},
+{cat:"Easy numbers",st:"NYC",n:"917-796-6770",price:"$95"},
+{cat:"Easy numbers",st:"NYC",n:"929-359-2770",price:"$95"},
+{cat:"Easy numbers",st:"NYC",n:"929-617-8770",price:"$95"}
 ];
