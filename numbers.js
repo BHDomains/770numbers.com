@@ -12,6 +12,7 @@ window.NUMBERS=[
 {cat:"NYC",st:"NYC, one digit apart",block:["917-467-8770","917-467-9770"],price:"$150 each"},
 {cat:"NYC",st:"NYC, one digit apart",block:["929-880-8770","929-880-9770"],price:"$125 each"},
 {cat:"NYC",st:"NYC, both end in 1770",block:["929-876-1770","929-880-1770"],price:"$125 each"},
-{cat:"NYC",note:"Any two for $200. Add-on for each number: port to Google Voice +$20, cost price."},
-{cat:"NYC",note:"We will stay with you every step of the way."}
+{cat:"NYC",note:"Any two of these for $200."},
+{cat:"Options",note:"Port any number to Google Voice: +$20, cost price."},
+{cat:"Options",note:"We will stay with you every step of the way."}
 ];
