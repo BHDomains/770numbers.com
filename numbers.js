@@ -16,7 +16,7 @@ window.NUMBERS=[
 {cat:"Options",note:"Port any number to Google Voice: +$20, cost price."},
 {cat:"Options",note:"We will stay with you every step of the way."}
 ,
-{cat:"VIP numbers",st:"Toll-free",n:"844-624-3365",w:["844-MAID-365", "844-MAIDEN-5"]},
+{cat:"VIP numbers",st:"Toll-free",n:"844-624-3365",w:["844-MAID-365", "844-MAIDEN-L(ANE)"]},
 {cat:"VIP numbers",st:"Anaheim, CA",n:"714-900-0444"},
 {cat:"VIP numbers",st:"Annapolis, MD",n:"443-926-2000"},
 {cat:"VIP numbers",st:"Asheboro, NC",n:"336-953-7000"},
