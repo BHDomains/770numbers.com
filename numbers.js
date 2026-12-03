@@ -13,8 +13,8 @@ window.NUMBERS=[
 {cat:"NYC",st:"NYC, one digit apart",block:["929-880-8770","929-880-9770"],price:"$125 each"},
 {cat:"NYC",st:"NYC, both end in 1770",block:["929-876-1770","929-880-1770"],price:"$125 each"},
 {cat:"NYC",note:"Any two of these for $200."},
-{cat:"Options",note:"Port any number to Google Voice: +$20, cost price."},
-{cat:"Options",note:"We will stay with you every step of the way."}
+{cat:"Options",note:"Money-back guarantee: if the number does not switch over successfully and ends up staying on our account, we refund you within 30 days."},
+{cat:"Options",note:"We will walk you through every step needed until the number reaches its final destination."}
 ,
 {cat:"Toll-free numbers",st:"Toll-free",n:"844-624-3365",w:["844-MAID-365", "844-MAIDEN-L(ANE)"]},
 {cat:"VIP numbers",st:"Anaheim, CA",n:"714-900-0444"},
