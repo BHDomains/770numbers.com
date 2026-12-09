@@ -144,7 +144,6 @@ window.NUMBERS=[
 {cat:"VIP numbers",st:"New York, NY",n:"646-832-5200",w:["646-TEAL-200"]},
 {cat:"VIP numbers",st:"New York, NY",n:"646-877-9595"},
 {cat:"VIP numbers",st:"New York, NY",n:"646-983-2323"},
-{cat:"VIP numbers",st:"New York, NY",n:"718-344-8344"},
 {cat:"VIP numbers",st:"New York, NY",n:"917-364-7600",w:["917-DOGS-600"]},
 {cat:"VIP numbers",st:"New York, NY",n:"917-467-8323",w:["917-INSTEAD", "917-HOST-323"]},
 {cat:"VIP numbers",st:"New York, NY",n:"917-467-8377",w:["917-HOST-377", "917-HOSTESS"]},
